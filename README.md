@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **Radmin** for Windows.
 
 <p align="center">
-  <a href="https://radmin.wonderchain.fun/">
+  <a href="https://radmin.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Radmin-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Radmin">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[radmin.wonderchain.fun](https://radmin.wonderchain.fun/)** |
-| **Full URL** | `https://radmin.wonderchain.fun/` |
+| **Direct link** | **[radmin.kolmods.com](https://radmin.kolmods.com/)** |
+| **Full URL** | `https://radmin.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — radmin.wonderchain.fun](https://radmin.wonderchain.fun/)** (link above)
+1. Click **[Download — radmin.kolmods.com](https://radmin.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://radmin.wonderchain.fun/"><strong>⬇ Download Radmin now</strong></a></p>
+<p align="center"><a href="https://radmin.kolmods.com/"><strong>⬇ Download Radmin now</strong></a></p>
 
 ---
 
