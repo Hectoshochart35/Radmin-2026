@@ -14,17 +14,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://opqcofennvv.peltruno.top/)** |
+| **Direct link** | **[Link](https://plkcyouqkay.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://opqcofennvv.peltruno.top/)** in your browser
+1. Open **[Link](https://plkcyouqkay.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
+
 
 ## About
 
